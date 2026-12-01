@@ -9,7 +9,7 @@ Check the section below to find your mod's folder/file structure, then install y
 ::: tip
 
 **Checking folder/file structures**
-
+n
 * If the mod solely includes a `romfs` (and/or `exefs` folder), you will need to place that folder inside of `sd:/atmosphere/contents/<title_id>/`.
     * **Note:** The title ID folder has to be created manually in this case. This is game specific and the title ID of every game can be found on the following websites: [switchbrew](https://switchbrew.org/wiki/Title_list/Games) and [nswdb](https://nswdb.com/).
 * If the mod solely includes a `contents` folder, you can simply copy that folder to `sd:/atmosphere/` on your microSD card and merge folders if prompted.
@@ -25,7 +25,7 @@ Check the section below to find your mod's folder/file structure, then install y
 
 :::
 
-In the image below, you can see a Batman skin mod being used in The Legend of Zelda: Breath of the Wild. In this example, the title ID and mod installation directory would be `sd:/atmosphere/contents/0100509005AF2000/`.
+In the image below, you can see a Batman skin mod being used in The Legend of Zelda: Breath of the Wild. In this example, the title ID and mod installation directory would be `sd:/atmosphere/contents/01007EF00011E000/`.
 
 ![ExampleGameMod](../extras/img/game_modding.jpg)
 
